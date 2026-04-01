@@ -1,0 +1,199 @@
+{
+  "publications": [
+    {
+      "id": "1",
+      "titre": "Publication #1",
+      "auteur": "Antoine Simard",
+      "date": "2026-02-11",
+      "contenu": [
+        "(1) Bonjour, voici le contenu de la publication #1",
+        "(2) Bonjour, voici le contenu de la publication #1",
+        "(3) Bonjour, voici le contenu de la publication #1",
+        "(4) Bonjour, voici le contenu de la publication #1"
+      ]
+    },
+    {
+      "id": "2",
+      "titre": "Publication #2",
+      "auteur": "Antoine Simard",
+      "date": "2026-02-11",
+      "contenu": [
+        "(1) Bonjour, voici le contenu de la publication #2",
+        "(2) Bonjour, voici le contenu de la publication #2",
+        "(3) Bonjour, voici le contenu de la publication #2",
+        "(4) Bonjour, voici le contenu de la publication #2"
+      ]
+    },
+    {
+      "id": "3",
+      "titre": "Publication #3",
+      "auteur": "Antoine Simard",
+      "date": "2026-02-11",
+      "contenu": [
+        "(1) Bonjour, voici le contenu de la publication #3",
+        "(2) Bonjour, voici le contenu de la publication #3",
+        "(3) Bonjour, voici le contenu de la publication #3",
+        "(4) Bonjour, voici le contenu de la publication #3"
+      ]
+    },
+    {
+      "id": "4",
+      "titre": "Publication #4",
+      "auteur": "Antoine Simard",
+      "date": "2026-02-11",
+      "contenu": [
+        "(1) Bonjour, voici le contenu de la publication #4",
+        "(2) Bonjour, voici le contenu de la publication #4",
+        "(3) Bonjour, voici le contenu de la publication #4",
+        "(4) Bonjour, voici le contenu de la publication #4"
+      ]
+    },
+    {
+      "id": "5",
+      "titre": "Publication #5",
+      "auteur": "Antoine Simard",
+      "date": "2026-02-11",
+      "contenu": [
+        "(1) Bonjour, voici le contenu de la publication #5",
+        "(2) Bonjour, voici le contenu de la publication #5",
+        "(3) Bonjour, voici le contenu de la publication #5",
+        "(4) Bonjour, voici le contenu de la publication #5"
+      ]
+    },
+    {
+      "id": "6",
+      "titre": "Publication #6",
+      "auteur": "Antoine Simard",
+      "date": "2026-02-11",
+      "contenu": [
+        "(1) Bonjour, voici le contenu de la publication #6",
+        "(2) Bonjour, voici le contenu de la publication #6",
+        "(3) Bonjour, voici le contenu de la publication #6",
+        "(4) Bonjour, voici le contenu de la publication #6"
+      ]
+    },
+    {
+      "id": "7",
+      "titre": "Publication #7",
+      "auteur": "Antoine Simard",
+      "date": "2026-02-11",
+      "contenu": [
+        "(1) Bonjour, voici le contenu de la publication #7",
+        "(2) Bonjour, voici le contenu de la publication #7",
+        "(3) Bonjour, voici le contenu de la publication #7",
+        "(4) Bonjour, voici le contenu de la publication #7"
+      ]
+    },
+    {
+      "titre": "test creation",
+      "auteur": "test",
+      "date": "2026-03-30T18:15:57.129Z",
+      "contenu": [
+        "test",
+        "test",
+        "test",
+        "test"
+      ],
+      "id": "HkzgDHM50f8"
+    },
+    {
+      "titre": "Test titre",
+      "auteur": "Test auteur",
+      "date": "2026-03-30T18:45:35.466Z",
+      "contenu": [
+        "Ligne 1",
+        "Ligne 2",
+        "Ligne 3",
+        "Ligne 4"
+      ],
+      "id": "sc07RS243Pw"
+    }
+  ],
+  "commentaires": [
+    {
+      "id": "1",
+      "publication": 1,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #1 sur la publication #1"
+    },
+    {
+      "id": "2",
+      "publication": 2,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #2 sur la publication #2"
+    },
+    {
+      "id": "3",
+      "publication": 3,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #3 sur la publication #3"
+    },
+    {
+      "id": "4",
+      "publication": 4,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #4 sur la publication #4"
+    },
+    {
+      "id": "5",
+      "publication": 5,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #5 sur la publication #5"
+    },
+    {
+      "id": "6",
+      "publication": 6,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #6 sur la publication #6"
+    },
+    {
+      "id": "7",
+      "publication": 7,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #7 sur la publication #7"
+    },
+    {
+      "id": "8",
+      "publication": 1,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #8 sur la publication #1"
+    },
+    {
+      "id": "9",
+      "publication": 2,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #9 sur la publication #2"
+    },
+    {
+      "id": "10",
+      "publication": 3,
+      "date": "2026-02-12",
+      "contenu": "Bonjour, voici le commentaire #10 sur la publication #3"
+    },
+    {
+      "id": "7b2f",
+      "publication": "2",
+      "date": "2026-03-18T21:02:52.196Z",
+      "contenu": "test"
+    },
+    {
+      "id": "eb11",
+      "publication": "2",
+      "date": "2026-03-23T16:42:54.077Z",
+      "contenu": "allo"
+    },
+    {
+      "id": "61c1",
+      "publication": "2",
+      "date": "2026-03-23T16:44:56.168Z",
+      "contenu": "test1"
+    },
+    {
+      "id": "4057",
+      "publication": "2",
+      "date": "2026-03-23T16:55:44.200Z",
+      "contenu": "bonsoir"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
